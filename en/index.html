@@ -769,6 +769,7 @@
   </p>
 
   <h3 id="storage-list">Browser storage</h3>
+  <p>For display preferences stored on your device and synced to your account, and for local writing recovery, see <a href="#release-14-privacy">personalization and saved writing</a>.</p>
   <div class="table-wrap table-responsive">
     <table class="table table-striped">
       <thead><tr><th scope="col">Key</th><th scope="col">Purpose</th><th scope="col">Contents</th></tr></thead>
@@ -776,7 +777,7 @@
         <tr><td><code>arabdev.lang</code></td><td>Remembers your interface language, including before you sign in.</td><td><code>ar</code> or <code>en</code></td></tr>
         <tr><td><code>arabdev.mode</code></td><td>Remembers light, dark or system appearance, so the page does not flash the wrong colours while loading.</td><td><code>light</code>, <code>dark</code> or <code>system</code></td></tr>
         <tr><td><code>arabdev.session</code></td><td>A hint that this browser has signed in before, so ArabDev knows whether to try to restore your session. It contains no identifier or token.</td><td><code>1</code>, or absent</td></tr>
-        <tr><td><code>mui-color-scheme-light</code>, <code>mui-color-scheme-dark</code></td><td>Set by the interface library ArabDev uses, to remember which colour palette belongs to light and dark mode.</td><td><code>light</code> or <code>dark</code></td></tr>
+        <tr><td><code>mui-color-scheme-light</code>, <code>mui-color-scheme-dark</code></td><td>Older versions stored theme choices here. These entries may still appear in your browser. The current interface uses <code>arabdev.mode</code>.</td><td><code>light</code> or <code>dark</code></td></tr>
         <tr><td><code>react-router-scroll-positions</code></td><td>Remembers how far you had scrolled on pages you visited in this tab, so the Back button returns you to the same place. Kept in session storage, which the browser deletes when you close the tab.</td><td>ArabDev page addresses and scroll positions</td></tr>
       </tbody>
     </table>
