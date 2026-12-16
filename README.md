@@ -1,7 +1,6 @@
 # ArabDev Privacy Policy
 
-The ArabDev Privacy Policy: 28 sections in Arabic and English explaining what is
-collected, why, who can see it, and how long it is kept. ArabDev never sells user information.
+The Arabic and English pages explain what information ArabDev collects, who can see it and how long it is kept. The policy update for ArabDev 1.5 awaits review.
 
 Live at **https://privacy.arabdev.site**
 
@@ -16,9 +15,8 @@ assets/        stylesheets, scripts and self-hosted fonts (site.css and site.js 
 favicon.svg
 ```
 
-It is a plain static site: HTML, CSS and a little JavaScript, with no build step and no
-dependencies. Everything is readable without JavaScript; the script only adds conveniences such as
-search, the contents list, the phone menu and the light/dark switch. The look matches the ArabDev app.
+The static pages use local Bootstrap 3.4.1 and jQuery assets. No build step is required.
+The text remains readable without JavaScript.
 
 ## Deploying
 
