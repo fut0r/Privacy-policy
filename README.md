@@ -1,6 +1,6 @@
 # ArabDev Privacy Policy
 
-The Arabic and English pages explain what information ArabDev collects, who can see it and how long it is kept. The policy update for ArabDev 1.5 awaits review.
+The Arabic and English pages explain what information ArabDev collects, who can see it and how long it is kept. Policy version 1.8 documents ArabDev 1.5.
 
 Live at **https://privacy.arabdev.site**
 
